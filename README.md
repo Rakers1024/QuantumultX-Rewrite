@@ -20,6 +20,12 @@ https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/main/Rakers.sni
 
 订阅跟随 main。希望固定首版时，可将地址中的 main 改成 v1.0.0。若从其他合集迁移，先停用重叠的重写资源，再检查本地 MitM 列表。不要同时订阅固定版和更新版。
 
+## 重写 v1.2.0
+
+554 条原生重写，含 511 条请求拦截和 43 条 JSON 响应处理。本版新增 79 条，覆盖哔哩哔哩推荐与开屏、12306 广告接口、高德地图、知乎、酷我音乐、美团及更多应用。订阅地址不变。
+
+**MitM 范围由 368 个增至 418 个精确主机。** 详见[新增主机、逐项索引与测试说明](V1.2.md)。如需保留之前的解密范围，可固定订阅 [v1.1.0](https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/v1.1.0/Rakers.snippet)。
+
 ## 重写 v1.1.0
 
 单一订阅合并了 475 条原生重写，其中 443 条拦截独立请求，32 条按字段处理 JSON。下游无需再订阅旧合集。此前版本仍可通过 [v1.0.0](https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/v1.0.0/Rakers.snippet) 获取。
