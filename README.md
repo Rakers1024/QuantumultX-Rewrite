@@ -20,6 +20,12 @@ https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/main/Rakers.sni
 
 订阅跟随 main。希望固定首版时，可将地址中的 main 改成 v1.0.0。若从其他合集迁移，先停用重叠的重写资源，再检查本地 MitM 列表。不要同时订阅固定版和更新版。
 
+## 重写 v1.3.0
+
+584 条原生重写，含 513 条独立请求拦截和 71 条 JSON 响应处理。新增 YouTube、X、TikTok、抖音的网页规则，Instagram 时间线与快拍规则，以及微博、贴吧、知乎、斗鱼、腾讯新闻、爱奇艺、芒果 TV 和优酷的部分广告处理。
+
+**MitM 范围由 418 增至 429 个精确主机**，包含 x.com 和 i.instagram.com。路径匹配不限制同主机的 HTTPS 解密范围。查看[新增主机、测试及客户端限制](V1.3.md)。需要保留旧版可固定到 [v1.2.0](https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/v1.2.0/Rakers.snippet)。
+
 ## 重写 v1.2.0
 
 554 条原生重写，含 511 条请求拦截和 43 条 JSON 响应处理。本版新增 79 条，覆盖哔哩哔哩推荐与开屏、12306 广告接口、高德地图、知乎、酷我音乐、美团及更多应用。订阅地址不变。
