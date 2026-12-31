@@ -1,8 +1,16 @@
-# Rakers · Quantumult X Rewrite
+# Rakers · Quantumult X 重写与分流
 
-适用于 Quantumult X 1.9.0 的单文件重写订阅。仅维护 [Rakers.snippet](Rakers.snippet)，不包含整机配置、节点、分流、证书或远程 JavaScript。
+适用于 Quantumult X 1.9.0。重写与分流独立订阅，不包含整机配置、节点、证书或远程 JavaScript。
 
-## 订阅
+## 分流订阅
+
+[Rakers.list](Rakers.list) 供分流资源使用。每行规则指定自己的策略，订阅时不强制覆盖策略，关闭资源解析器。默认出口保留在本地配置中。若客户端不接受空资源，请在添加第一条规则后再启用。
+
+```text
+https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/main/Rakers.list
+```
+
+## 重写订阅
 
 在 Quantumult X 的重写资源中添加下方地址，关闭资源解析器。首次使用时手动更新，确认加载后开启重写。HTTPS 重写需要已安装并信任的个人 MitM 证书。请勿分享证书、密钥或带凭据的请求日志。
 
@@ -12,7 +20,7 @@ https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/main/Rakers.sni
 
 订阅跟随 main。希望固定首版时，可将地址中的 main 改成 v1.0.0。若从其他合集迁移，先停用重叠的重写资源，再检查本地 MitM 列表。不要同时订阅固定版和更新版。
 
-## v1.0.0
+## 重写 v1.0.0
 
 45 条原生重写，39 个精确主机。按应用注释，可在文件中搜索名称。
 
