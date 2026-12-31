@@ -1,0 +1,36 @@
+# Rakers · Quantumult X Rewrite
+
+适用于 Quantumult X 1.9.0 的单文件重写订阅。仅维护 [Rakers.snippet](Rakers.snippet)，不包含整机配置、节点、分流、证书或远程 JavaScript。
+
+## 订阅
+
+在 Quantumult X 的重写资源中添加下方地址，关闭资源解析器。首次使用时手动更新，确认加载后开启重写。HTTPS 重写需要已安装并信任的个人 MitM 证书。请勿分享证书、密钥或带凭据的请求日志。
+
+```text
+https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/main/Rakers.snippet
+```
+
+订阅跟随 main。希望固定首版时，可将地址中的 main 改成 v1.0.0。若从其他合集迁移，先停用重叠的重写资源，再检查本地 MitM 列表。不要同时订阅固定版和更新版。
+
+## v1.0.0
+
+45 条原生重写，39 个精确主机。按应用注释，可在文件中搜索名称。
+
+| 范围 | 处理方式 |
+| --- | --- |
+| 豆瓣、贴吧、起点、米游社、腾讯新闻等 | 拦截独立的开屏、横幅或广告素材请求 |
+| 淘宝、闲鱼、拼多多、美团等 | 只匹配选定的广告接口，保留其他请求 |
+| 高德、腾讯地图、马蜂窝等 | 拦截开屏接口及对应素材目录 |
+| QQ 音乐、YouTube 等 | YouTube 只处理独立的 player/ad_break 请求，无法覆盖所有视频广告 |
+| 知乎、酷安、小红书 | 用 jsonjq 处理特定广告字段，保留普通内容、分页和未知对象 |
+
+## 范围与维护
+
+- HTTPS 解密按主机生效，范围比重写路径更广。移除某个应用时应同时检查末尾的 hostname。无需某个主机的其他重写时再移除该主机。
+- 不做网页脚本注入、登录跳转、凭据采集或安全响应头修改。避免金融、支付、医疗和微信风险提示接口。
+- 只在本仓库修改订阅文件。上游只用于核对接口路径和字段，不自动同步。提交前检查精确域名、路径边界、查询参数以及无广告、异常结构下的 JSON 输出。
+- 首版通过本地正则与 jq 样例检查。App 版本、接口变化、证书固定和缓存都可能影响效果，尚未在 iPhone 上逐项验证。若应用异常，先停用订阅重试。
+
+## 参考资料
+
+[圈 X 官方语法](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf) · [开屏接口](https://ddgksf2013.top/rewrite/StartUpAds.conf) · [应用接口与字段](https://github.com/fmz200/wool_scripts/tree/main/Scripts) · [广告接口](https://github.com/blackmatrix7/ios_rule_script/tree/master/rewrite/QuantumultX) · [YouTube 请求路径](https://github.com/falconchen/shell/tree/main/quantumultx/YouTube)

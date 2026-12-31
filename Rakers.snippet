@@ -1,0 +1,105 @@
+# Rakers · Quantumult X 1.9.0 · v1.0.0
+# 仅使用原生重写。可按注释逐行停用。
+
+# ── 01  社区与阅读 ──
+# 豆瓣 · 开屏
+^https?://api\.douban\.com/v2/app_ads/splash/?(?:\?[^#]*)?$ url reject-200
+# 百度贴吧 · 开屏
+^https?://c\.tieba\.baidu\.com/c/s/splashSchedule/?(?:\?[^#]*)?$ url reject-200
+# 百度贴吧 · 广告卡片
+^https?://tiebac\.baidu\.com/c/f/ad/getFeedAd/?(?:\?[^#]*)?$ url reject-200
+# 米游社 · 开屏
+^https?://bbs-api\.miyoushe\.com/apihub/api/getAppSplash/?(?:\?[^#]*)?$ url reject-200
+# 起点读书 · 开屏
+^https?://magev6\.if\.qidian\.com/argus/api/v4/client/getsplashscreen/?(?:\?[^#]*)?$ url reject-200
+# 起点读书 · 开屏
+^https?://mage\.if\.qidian\.com/argus/api/v4/client/getsplashscreen/?(?:\?[^#]*)?$ url reject-200
+# 追书神器 · 开屏
+^https?://api\.zhuishushenqi\.com/splashes/ios/?(?:\?[^#]*)?$ url reject-200
+# 脉脉 · 开屏
+^https?://api\.taou\.com/sdk/global/splash_ad/?(?:\?[^#]*)?$ url reject-200
+# 腾讯新闻 · 开屏
+^https?://r\.inews\.qq\.com/getSplash/?(?:\?[^#]*)?$ url reject-200
+# 腾讯新闻 · 横幅
+^https?://r\.inews\.qq\.com/getBannerAds/?(?:\?[^#]*)?$ url reject-200
+
+# ── 02  购物与生活 ──
+# 淘宝 · 广告素材
+^https?://acs\.m\.taobao\.com/gw/mtop\.alibaba\.advertisementservice\.getadv(?:/[0-9]+(?:\.[0-9]+)*)?/?(?:\?[^#]*)?$ url reject-dict
+# 淘宝 · 首页开屏
+^https?://guide-acs\.m\.taobao\.com/gw/mtop\.taobao\.wireless\.home\.splash\.awesome\.get(?:/[0-9]+(?:\.[0-9]+)*)?/?(?:\?[^#]*)?$ url reject-dict
+# 闲鱼 · 开屏广告
+^https?://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlecommerce\.splash\.ads(?:/[0-9]+(?:\.[0-9]+)*)?/?(?:\?[^#]*)?$ url reject-dict
+# 菜鸟 · 广告素材
+^https?://guide-acs\.m\.taobao\.com/gw/mtop\.cainiao\.adx\.flyad\.getad(?:/[0-9]+(?:\.[0-9]+)*)?/?(?:\?[^#]*)?$ url reject-dict
+# 飞猪 · 开屏策略
+^https?://acs\.m\.taobao\.com/gw/mtop\.fliggy\.crm\.screen\.availablesplashstrategies(?:/[0-9]+(?:\.[0-9]+)*)?/?(?:\?[^#]*)?$ url reject-dict
+# 拼多多 · 开屏
+^https?://api\.pinduoduo\.com/api/cappuccino/splash/?(?:\?[^#]*)?$ url reject-200
+# 拼多多 · 开屏
+^https?://api\.yangkeduo\.com/api/cappuccino/splash/?(?:\?[^#]*)?$ url reject-200
+# 美团 · 商城开屏
+^https?://mall\.meituan\.com/api/c/homepage/splash/?(?:\?[^#]*)?$ url reject-dict
+# 麦当劳 · 开屏
+^https?://api\.mcd\.cn/bff/portal/home/splash/?(?:\?[^#]*)?$ url reject-200
+# 网易严选 · 启动素材
+^https?://support\.you\.163\.com/xhr/boot/getBootMedia\.json/?(?:\?[^#]*)?$ url reject-200
+# 小米商城 · 开屏
+^https?://shop-api\.retail\.mi\.com/mtop/navi/skywheel/mishop/splash/?(?:\?[^#]*)?$ url reject-200
+
+# ── 03  出行与工具 ──
+# 高德地图 · 开屏
+^https?://amap-aos-info-nogw\.amap\.com/ws/aos/alimama/splash_screen_rt/?(?:\?[^#]*)?$ url reject-200
+# 腾讯地图 · 开屏素材
+^https?://3gimg\.qq\.com/tencentMapTouch/splash/[^?#]*(?:\?[^#]*)?$ url reject-200
+# 腾讯地图 · 开屏素材
+^https?://4gimg\.map\.qq\.com/mwaSplash/[^?#]*(?:\?[^#]*)?$ url reject-200
+# 马蜂窝 · 启动广告
+^https?://mapi\.mafengwo\.cn/ad/get_launch_ad_list/v2/?(?:\?[^#]*)?$ url reject-dict
+# 途牛 · 开屏
+^https?://m\.tuniu\.com/api/operation/splash/?(?:\?[^#]*)?$ url reject-200
+# 青岛地铁 · 开屏
+^https?://api\.qd-metro\.com/ngstatic/appScreenAds/?(?:\?[^#]*)?$ url reject-200
+# 百度网盘 · 广告接口
+^https?://pan\.baidu\.com/rest/2\.0/pcs/ad/?(?:\?[^#]*)?$ url reject-200
+# 网易邮箱 · 广告接口
+^https?://appconf\.mail\.163\.com/mmad/get\.do/?(?:\?[^#]*)?$ url reject-200
+
+# ── 04  影音 ──
+# QQ 音乐 · 开屏素材
+^https?://y\.gtimg\.cn/music/common/upload/t_splash_info/[^?#]*(?:\?[^#]*)?$ url reject-200
+# 百视通 · 启动广告
+^https?://bp-api\.bestv\.com\.cn/cms/api/free/open/advertisingV2/?(?:\?[^#]*)?$ url reject-dict
+# 小爱音箱 · 开屏
+^https?://info\.mina\.mi\.com/advertise/splash/?(?:\?[^#]*)?$ url reject-200
+# 小米电视 · 开屏
+^https?://marketing-aibox\.v\.mitvos\.com/advertise/splash/?(?:\?[^#]*)?$ url reject-200
+# YouTube · 仅限独立广告请求
+^https?://youtubei\.googleapis\.com/youtubei/v1/player/ad_break/?(?:\?[^#]*)?$ url reject-dict
+# YouTube · 仅限独立广告请求
+^https?://youtubei-att\.googleapis\.com/youtubei/v1/player/ad_break/?(?:\?[^#]*)?$ url reject-dict
+# YouTube · 仅限独立广告请求
+^https?://www\.youtube\.com/youtubei/v1/player/ad_break/?(?:\?[^#]*)?$ url reject-dict
+# YouTube · 仅限独立广告请求
+^https?://m\.youtube\.com/youtubei/v1/player/ad_break/?(?:\?[^#]*)?$ url reject-dict
+# YouTube · 仅限独立广告请求
+^https?://music\.youtube\.com/youtubei/v1/player/ad_break/?(?:\?[^#]*)?$ url reject-dict
+# YouTube · 仅限独立广告请求
+^https?://youtube\.com/youtubei/v1/player/ad_break/?(?:\?[^#]*)?$ url reject-dict
+
+# ── 05  信息流与开屏 JSON · 缺少目标字段时保留原内容 ──
+# 知乎 · 推荐流
+^https?://api\.zhihu\.com/topstory/recommend/?(?:\?[^#]*)?$ url jsonjq-response-body 'if (try (.data | type) catch "") == "array" then .data |= map(select(try (.type != "feed_advert") catch true)) else . end'
+# 酷安 · 赞助卡片
+^https?://api\.coolapk\.com/v6/main/indexV8/?(?:\?[^#]*)?$ url jsonjq-response-body 'if (try (.data | type) catch "") == "array" then .data |= map(select(try (.entityTemplate != "sponsorCard") catch true)) else . end'
+# 酷安 · 赞助卡片
+^https?://api\.coolapk\.com/v6/main/dataList/?(?:\?[^#]*)?$ url jsonjq-response-body 'if (try (.data | type) catch "") == "array" then .data |= map(select(try (.entityTemplate != "sponsorCard") catch true)) else . end'
+# 酷安 · 赞助卡片
+^https?://api\.coolapk\.com/v6/page/dataList/?(?:\?[^#]*)?$ url jsonjq-response-body 'if (try (.data | type) catch "") == "array" then .data |= map(select(try (.entityTemplate != "sponsorCard") catch true)) else . end'
+# 小红书 · 推荐流
+^https?://edith\.xiaohongshu\.com/api/sns/v6/homefeed/?(?:\?[^#]*)?$ url jsonjq-response-body 'if (try (.data | type) catch "") == "array" then .data |= map(select(try (.ads_info == null or .ads_info == false) catch true)) else . end'
+# 小红书 · 开屏广告组
+^https?://edith\.xiaohongshu\.com/api/sns/v1/system_service/splash_config/?(?:\?[^#]*)?$ url jsonjq-response-body 'if (try (.data.ads_groups | type) catch "") == "array" then .data.ads_groups = [] else . end'
+
+# 仅解密上述精确主机
+hostname = 3gimg.qq.com, 4gimg.map.qq.com, acs.m.goofish.com, acs.m.taobao.com, amap-aos-info-nogw.amap.com, api.coolapk.com, api.douban.com, api.mcd.cn, api.pinduoduo.com, api.qd-metro.com, api.taou.com, api.yangkeduo.com, api.zhihu.com, api.zhuishushenqi.com, appconf.mail.163.com, bbs-api.miyoushe.com, bp-api.bestv.com.cn, c.tieba.baidu.com, edith.xiaohongshu.com, guide-acs.m.taobao.com, info.mina.mi.com, m.tuniu.com, m.youtube.com, mage.if.qidian.com, magev6.if.qidian.com, mall.meituan.com, mapi.mafengwo.cn, marketing-aibox.v.mitvos.com, music.youtube.com, pan.baidu.com, r.inews.qq.com, shop-api.retail.mi.com, support.you.163.com, tiebac.baidu.com, www.youtube.com, y.gtimg.cn, youtube.com, youtubei-att.googleapis.com, youtubei.googleapis.com
