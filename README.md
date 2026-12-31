@@ -1,6 +1,6 @@
 # Rakers · Quantumult X 重写与分流
 
-适用于 Quantumult X 1.9.0。重写与分流独立订阅，不包含整机配置、节点、证书或远程 JavaScript。
+适用于 Quantumult X 1.9.0。重写与分流独立订阅，不包含整机配置、节点或证书。v1.4 起使用本仓库编写的响应脚本，URL 固定到完整提交号。
 
 ## 分流订阅
 
@@ -19,6 +19,16 @@ https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/main/Rakers.sni
 ```
 
 订阅跟随 main。希望固定首版时，可将地址中的 main 改成 v1.0.0。若从其他合集迁移，先停用重叠的重写资源，再检查本地 MitM 列表。不要同时订阅固定版和更新版。
+
+## 重写 v1.4.0 · iOS App
+
+| 订阅方式 | 覆盖范围 |
+| --- | --- |
+| [Rakers.snippet](https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/main/Rakers.snippet) | 原地址继续更新，595 条。加入 YouTube 播放与信息流处理，更新 Instagram 时间线 |
+| [Rakers-All.snippet](https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/main/Rakers-All.snippet) | 单独使用，602 条。包含主订阅和 X、TikTok、抖音的实验规则 |
+| [Native.snippet](https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/main/Native.snippet) | 可选增量 7 条，供保留主订阅并希望独立开关实验规则时使用 |
+
+合并版请停用另外两份。实验规则增加 7 个解密主机，可能影响登录与加载。未在 iPhone 验证。详见[支持范围、脚本审查、测试和回退](V1.4.md)。希望保持无 JS 可固定到 [v1.3.0](https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/v1.3.0/Rakers.snippet)。
 
 ## 重写 v1.3.0
 
