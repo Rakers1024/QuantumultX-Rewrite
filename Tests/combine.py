@@ -10,6 +10,9 @@ def read(name):
 base, hosts = read('Rakers')
 extra, additional = read('Native')
 assert not hosts & additional
+# Keep X profile and timeline connections outside MitM.
+for host in hosts | additional:
+    assert host != '*' and not re.search(r'(?:^|\\.)(?:x|twitter|twimg)\\.com$', host)
 title, rest = base.split('\n', 1)
 body = title+' · 含实验项，单独订阅\n'+rest+'\n'+'\n'.join(extra.splitlines()[2:])
 rules = [s for s in body.splitlines() if ' url ' in s]

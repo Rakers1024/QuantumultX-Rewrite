@@ -1,11 +1,7 @@
-# Rakers · Quantumult X 1.9.0 · v1.4.0 · 可选增量
+# Rakers · Quantumult X 1.9.0 · v1.4.1 · 可选增量
 # 仅与 Rakers.snippet 搭配。出现连接问题先关闭本资源。
 
 # ── 21  iOS 实验项 · 仅处理可读的 JSON 信息流 ──
-# X · 首页与关注
-^https://api\.x\.com/graphql/[A-Za-z0-9_-]{1,128}/Home(?:Latest)?Timeline(?:Query)?/?(?:\?[^#]*)?$ url script-response-body https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/17fabe04e564b20c8f1a84e0820f767626f282e7/Scripts/feed.js
-# X · 首页与关注
-^https://api\.twitter\.com/graphql/[A-Za-z0-9_-]{1,128}/Home(?:Latest)?Timeline(?:Query)?/?(?:\?[^#]*)?$ url script-response-body https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/17fabe04e564b20c8f1a84e0820f767626f282e7/Scripts/feed.js
 # TikTok · 推荐与关注
 ^https://api16-normal-c-alisg\.tiktokv\.com/aweme/v[12]/(?:follow/)?feed/?(?:\?[^#]*)?$ url script-response-body https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/17fabe04e564b20c8f1a84e0820f767626f282e7/Scripts/feed.js
 # TikTok · 推荐与关注
@@ -18,4 +14,4 @@
 ^https://api3-normal-c-hl\.amemv\.com/aweme/v[12]/(?:follow/)?feed/?(?:\?[^#]*)?$ url script-response-body https://raw.githubusercontent.com/Rakers1024/QuantumultX-Rewrite/17fabe04e564b20c8f1a84e0820f767626f282e7/Scripts/feed.js
 
 # 仅解密命中规则所需的精确主机
-hostname = api.twitter.com, api.x.com, api16-normal-c-alisg.tiktokv.com, api16-normal-c-useast1a.tiktokv.com, api3-normal-c-hl.amemv.com, api5-core-c-lq.amemv.com, api5-normal-c-lq.amemv.com
+hostname = api16-normal-c-alisg.tiktokv.com, api16-normal-c-useast1a.tiktokv.com, api3-normal-c-hl.amemv.com, api5-core-c-lq.amemv.com, api5-normal-c-lq.amemv.com
